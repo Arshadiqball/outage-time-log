@@ -1,0 +1,12 @@
+{
+  "rows": [
+    {
+      "at": "01:10",
+      "note": "Power went out"
+    },
+    {
+      "at": "03:40",
+      "note": "Power came back"
+    }
+  ]
+}
